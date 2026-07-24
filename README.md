@@ -39,8 +39,10 @@ Durante o desenvolvimento deste projeto foram praticados conceitos como:
 
 ## 📸 Demonstração
 
+https://marcellenascimento.github.io/calculadora-react/
+
 ## 👩‍💻 Desenvolvido por
 
 **Marcelle Nascimento**
 
-[LinkedIn](https://www.linkedin.com/in/marcelle-nascimento-330944254/) • [GitHub](https://github.com/)
+[LinkedIn](https://www.linkedin.com/in/marcelle-nascimento-330944254/) • [GitHub](https://github.com/MarcelleNascimento)
